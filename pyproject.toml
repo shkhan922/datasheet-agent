@@ -1,0 +1,16 @@
+[project]
+name = "dsagent"
+version = "0.1.0"
+description = "Datasheet Agent: RAG + a custom-trained router model orchestrating tools over embedded datasheets and AT-command manuals"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

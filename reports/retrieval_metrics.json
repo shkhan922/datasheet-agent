@@ -1,0 +1,97 @@
+{
+  "questions": 30,
+  "configs": {
+    "bm25_only": {
+      "hit@1": 0.3,
+      "hit@3": 0.4,
+      "hit@5": 0.467,
+      "mrr@10": 0.377,
+      "median_ms": 7.9,
+      "misses_at_5": [
+        "How much current does the ESP32 draw in deep sleep?",
+        "What is the top CPU clock speed of the ESP32?",
+        "Which ESP32 GPIOs can only be used as inputs?",
+        "What resolution does the ESP32 ADC have?",
+        "What is the STM32F407 current consumption in Sleep mode?",
+        "What is the maximum CPU frequency of the STM32F407?",
+        "How do I join a Wi-Fi network using AT commands?",
+        "How can I reset the AT firmware to factory defaults?",
+        "How do I check the AT firmware version?",
+        "How do I open a TCP connection to a server with ESP-AT?",
+        "How do I switch the module to station mode?",
+        "How do I list nearby access points?",
+        "How do I read the module's IP address?",
+        "How do I put the ESP32 AT module into deep sleep?",
+        "How do I change the UART baud rate without saving it to flash?",
+        "How do I allow multiple simultaneous connections?"
+      ]
+    },
+    "dense_only": {
+      "hit@1": 0.333,
+      "hit@3": 0.667,
+      "hit@5": 0.733,
+      "mrr@10": 0.507,
+      "median_ms": 7.5,
+      "misses_at_5": [
+        "Which ESP32 GPIOs can only be used as inputs?",
+        "Does the ESP32 support Bluetooth Low Energy?",
+        "What is the absolute maximum VDD for the STM32F407?",
+        "Which pin carries USART1_TX on the STM32F407?",
+        "What temperature range is the STM32F407 rated for?",
+        "How do I join a Wi-Fi network using AT commands?",
+        "How do I read the module's IP address?",
+        "How do I put the ESP32 AT module into deep sleep?"
+      ]
+    },
+    "hybrid_unrouted": {
+      "hit@1": 0.3,
+      "hit@3": 0.633,
+      "hit@5": 0.733,
+      "mrr@10": 0.484,
+      "median_ms": 7.4,
+      "misses_at_5": [
+        "How much current does the ESP32 draw in deep sleep?",
+        "What is the top CPU clock speed of the ESP32?",
+        "Which ESP32 GPIOs can only be used as inputs?",
+        "Does the ESP32 support Bluetooth Low Energy?",
+        "How do I join a Wi-Fi network using AT commands?",
+        "How can I reset the AT firmware to factory defaults?",
+        "How do I read the module's IP address?",
+        "How do I put the ESP32 AT module into deep sleep?"
+      ]
+    },
+    "router_orchestrated": {
+      "hit@1": 0.433,
+      "hit@3": 0.733,
+      "hit@5": 0.8,
+      "mrr@10": 0.6,
+      "median_ms": 12.1,
+      "misses_at_5": [
+        "How much current does the ESP32 draw in deep sleep?",
+        "Which ESP32 GPIOs can only be used as inputs?",
+        "Does the ESP32 support Bluetooth Low Energy?",
+        "What is the maximum CPU frequency of the STM32F407?",
+        "How do I read the module's IP address?",
+        "How do I change the UART baud rate without saving it to flash?"
+      ]
+    },
+    "router_orchestrated_rerank": {
+      "hit@1": 0.367,
+      "hit@3": 0.7,
+      "hit@5": 0.733,
+      "mrr@10": 0.527,
+      "median_ms": 223.4,
+      "misses_at_5": [
+        "Does the ESP32 support Bluetooth Low Energy?",
+        "What is the absolute maximum VDD for the STM32F407?",
+        "Which pin carries USART1_TX on the STM32F407?",
+        "How fast can the STM32F407 SPI clock run?",
+        "What crystal frequencies can the STM32F407 HSE oscillator use?",
+        "How do I check the AT firmware version?",
+        "How do I read the module's IP address?",
+        "How do I change the UART baud rate without saving it to flash?"
+      ]
+    }
+  },
+  "router_agreement_on_gold": 0.733
+}

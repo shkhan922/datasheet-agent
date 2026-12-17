@@ -1,0 +1,18 @@
+# Public vendor documents. They are downloaded at build time and never committed or redistributed.
+# Each entry: id, title, url, kind (datasheet | at_manual), license note.
+sources:
+  - id: esp32_datasheet
+    title: ESP32 Series Datasheet (Espressif)
+    url: https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf
+    kind: datasheet
+    license: "Espressif documentation; downloaded for local indexing only"
+  - id: stm32f407_datasheet
+    title: STM32F405xx/STM32F407xx Datasheet (STMicroelectronics)
+    url: https://www.st.com/resource/en/datasheet/stm32f407vg.pdf
+    kind: datasheet
+    license: "ST documentation; downloaded for local indexing only"
+  - id: esp_at_guide
+    title: ESP-AT User Guide v3.4.0.0 for ESP32 (Espressif)
+    url: https://docs.espressif.com/projects/esp-at/en/release-v3.4.0.0/esp32/esp-at-en-release-v3.4.0.0-esp32.pdf
+    kind: at_manual
+    license: "Espressif documentation (Apache-2.0 docs repo); downloaded for local indexing only"

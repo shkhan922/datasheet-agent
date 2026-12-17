@@ -1,0 +1,20 @@
+# Core ML
+torch
+transformers
+sentence-transformers
+scikit-learn
+numpy
+# Document pipeline + retrieval
+pymupdf
+rank-bm25
+# Orchestration + serving
+langgraph
+fastapi
+uvicorn
+pydantic
+httpx
+openai
+mcp
+pyyaml
+# Dev
+pytest

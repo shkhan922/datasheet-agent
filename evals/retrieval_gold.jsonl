@@ -1,0 +1,30 @@
+{"question": "What supply voltage should I use for the ESP32?", "doc_id": "esp32_datasheet", "pages": [51], "expected_route": "electrical_spec"}
+{"question": "How much current does the ESP32 draw in deep sleep?", "doc_id": "esp32_datasheet", "pages": [30, 31], "expected_route": "electrical_spec"}
+{"question": "What is the top CPU clock speed of the ESP32?", "doc_id": "esp32_datasheet", "pages": [3, 4, 26], "expected_route": "doc_search"}
+{"question": "Which ESP32 pins are sampled at reset to choose boot settings?", "doc_id": "esp32_datasheet", "pages": [22, 23], "expected_route": "pin_lookup"}
+{"question": "What ambient temperature can the ESP32 operate in?", "doc_id": "esp32_datasheet", "pages": [51, 52], "expected_route": "electrical_spec"}
+{"question": "What is the absolute maximum voltage for the ESP32 supply pins?", "doc_id": "esp32_datasheet", "pages": [51], "expected_route": "electrical_spec"}
+{"question": "Which ESP32 GPIOs can only be used as inputs?", "doc_id": "esp32_datasheet", "pages": [4, 61], "expected_route": "pin_lookup"}
+{"question": "What resolution does the ESP32 ADC have?", "doc_id": "esp32_datasheet", "pages": [4, 43, 46], "expected_route": "doc_search"}
+{"question": "Does the ESP32 support Bluetooth Low Energy?", "doc_id": "esp32_datasheet", "pages": [1, 3, 8, 11, 35], "expected_route": "doc_search"}
+{"question": "What can the ULP coprocessor do while the ESP32 sleeps?", "doc_id": "esp32_datasheet", "pages": [26, 30, 31, 43], "expected_route": "doc_search"}
+{"question": "What VDD range does the STM32F407 accept?", "doc_id": "stm32f407_datasheet", "pages": [1, 16, 81, 82], "expected_route": "electrical_spec"}
+{"question": "What is the absolute maximum VDD for the STM32F407?", "doc_id": "stm32f407_datasheet", "pages": [80], "expected_route": "electrical_spec"}
+{"question": "Which pin carries USART1_TX on the STM32F407?", "doc_id": "stm32f407_datasheet", "pages": [57, 60, 64, 65], "expected_route": "pin_lookup"}
+{"question": "How fast can the STM32F407 SPI clock run?", "doc_id": "stm32f407_datasheet", "pages": [124], "expected_route": "electrical_spec"}
+{"question": "What is the STM32F407 current consumption in Sleep mode?", "doc_id": "stm32f407_datasheet", "pages": [91], "expected_route": "electrical_spec"}
+{"question": "What is the maximum CPU frequency of the STM32F407?", "doc_id": "stm32f407_datasheet", "pages": [1, 14, 16], "expected_route": "doc_search"}
+{"question": "How many timers does the STM32F407 have?", "doc_id": "stm32f407_datasheet", "pages": [1, 14, 33, 34, 35], "expected_route": "doc_search"}
+{"question": "Does the STM32F407 have a hardware random number generator?", "doc_id": "stm32f407_datasheet", "pages": [2, 14, 40], "expected_route": "doc_search"}
+{"question": "What temperature range is the STM32F407 rated for?", "doc_id": "stm32f407_datasheet", "pages": [16, 82], "expected_route": "electrical_spec"}
+{"question": "What crystal frequencies can the STM32F407 HSE oscillator use?", "doc_id": "stm32f407_datasheet", "pages": [103], "expected_route": "electrical_spec"}
+{"question": "How do I join a Wi-Fi network using AT commands?", "doc_id": "esp_at_guide", "pages": [65, 66], "expected_route": "at_command", "command": "AT+CWJAP"}
+{"question": "How can I reset the AT firmware to factory defaults?", "doc_id": "esp_at_guide", "pages": [37, 38], "expected_route": "at_command", "command": "AT+RESTORE"}
+{"question": "How do I check the AT firmware version?", "doc_id": "esp_at_guide", "pages": [35, 36], "expected_route": "at_command", "command": "AT+GMR"}
+{"question": "How do I open a TCP connection to a server with ESP-AT?", "doc_id": "esp_at_guide", "pages": [92, 93], "expected_route": "at_command", "command": "AT+CIPSTART"}
+{"question": "How do I switch the module to station mode?", "doc_id": "esp_at_guide", "pages": [63, 64], "expected_route": "at_command", "command": "AT+CWMODE"}
+{"question": "How do I list nearby access points?", "doc_id": "esp_at_guide", "pages": [69, 70], "expected_route": "at_command", "command": "AT+CWLAP"}
+{"question": "How do I read the module's IP address?", "doc_id": "esp_at_guide", "pages": [102, 103], "expected_route": "at_command", "command": "AT+CIFSR"}
+{"question": "How do I put the ESP32 AT module into deep sleep?", "doc_id": "esp_at_guide", "pages": [36, 37], "expected_route": "at_command", "command": "AT+GSLP"}
+{"question": "How do I change the UART baud rate without saving it to flash?", "doc_id": "esp_at_guide", "pages": [41, 42], "expected_route": "at_command", "command": "AT+UART_CUR"}
+{"question": "How do I allow multiple simultaneous connections?", "doc_id": "esp_at_guide", "pages": [102, 103], "expected_route": "at_command", "command": "AT+CIPMUX"}

@@ -1,0 +1,10 @@
+# Light dependency set for CI unit tests (no torch / model downloads needed).
+numpy
+rank-bm25
+pymupdf
+pyyaml
+langgraph
+fastapi
+pydantic
+httpx
+pytest
